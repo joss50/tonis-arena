@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-01T07:30:00+01:00",
+  updated: "2026-12-02T06:34:07+01:00",
   owner: "Toni",
   sections: [
     {
@@ -15,10 +15,9 @@ window.ARENA_DATA = {
       status: [
         { label: "Bundesliga", value: "Platz 2", detail: "23 Pkt · 11 Spiele · +20 · 1 Punkt hinter Dortmund (BVB verliert 1:2 gegen Leverkusen)" },
         { label: "Champions League", value: "8 Punkte", detail: "5 Spiele · 1:2 in Lille – erste Niederlage der Saison" },
-        { label: "DFB-Pokal", value: "Achtelfinale", detail: "Di 1.12. · 20:45 Uhr gegen Hertha BSC" }
+        { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – Gegner im Viertelfinale wird noch ausgelost" }
       ],
       fixtures: [
-        { start: "2026-12-01T20:45:00+01:00", comp: "DFB-Pokal · Achtelfinale", home: "FC Bayern", away: "Hertha BSC", venue: "Allianz Arena", tv: ["Sky", "RTL"] },
         { start: "2026-12-04T20:30:00+01:00", comp: "Bundesliga · 12. Spieltag", home: "FC Bayern", away: "SC Paderborn 07", venue: "Allianz Arena", tv: ["Sky"] },
         { start: "2026-12-08T21:00:00+01:00", comp: "Champions League · 6. Spieltag", home: "FC Bayern", away: "Slavia Prag", venue: "Allianz Arena", tv: ["Prime Video"] },
         { start: "2026-12-13T17:30:00+01:00", comp: "Bundesliga · 13. Spieltag", home: "TSG Hoffenheim", away: "FC Bayern", venue: "PreZero Arena", tv: ["DAZN"] },
@@ -26,10 +25,10 @@ window.ARENA_DATA = {
         { start: "2027-01-05T18:15:00+01:00", comp: "Testspiel", home: "FC Bayern", away: "Ajax Amsterdam", venue: "Nairobi (Kenia)", tv: ["ProSieben", "FC Bayern.tv plus"] }
       ],
       results: [
+        { start: "2026-12-01T20:45:00+01:00", comp: "DFB-Pokal · Achtelfinale", home: "FC Bayern", away: "Hertha BSC", score: "6:1", outcome: "S", note: "Olise, Pavlovic (3 Tore), Bischof und ein Eigentor – Bayern steht im Viertelfinale! Upamecano humpelt spät vom Platz" },
         { start: "2026-11-28T15:30:00+01:00", comp: "Bundesliga", home: "Hamburger SV", away: "FC Bayern", score: "0:0", outcome: "U", note: "Kimmich sieht kurz vor der Pause Rot – Bayern spielt die 2. Halbzeit zu zehnt" },
         { start: "2026-11-25T21:00:00+01:00", comp: "Champions League", home: "LOSC Lille", away: "FC Bayern", score: "2:1", outcome: "N", note: "Tor: Upamecano · Lille dreht das Spiel durch Ueda und ein unglückliches Eigentor" },
         { start: "2026-11-20T20:30:00+01:00", comp: "Bundesliga", home: "FC Bayern", away: "1. FC Köln", score: "1:1", outcome: "U", note: "Tor: Nathaniel Brown · Harry Kane verletzt ausgewechselt" },
-        { start: "2026-11-07T15:30:00+01:00", comp: "Bundesliga", home: "Mainz 05", away: "FC Bayern", score: "1:2", outcome: "S" },
         { start: "2026-11-03T21:00:00+01:00", comp: "Champions League", home: "Atlético Madrid", away: "FC Bayern", score: "0:2", outcome: "S" }
       ],
       tables: [
@@ -60,9 +59,9 @@ window.ARENA_DATA = {
         }
       ],
       news: [
+        { title: "Bayern gewinnt im DFB-Pokal 6:1 gegen Hertha BSC – Pavlovic schießt drei Tore, Bayern ist im Viertelfinale", date: "2026-12-02", source: "Sportschau" },
         { title: "Leverkusen gewinnt 2:1 in Dortmund – erste Liga-Niederlage für den BVB. Bayern bleibt nur 1 Punkt hinter Platz 1", date: "2026-11-29", source: "SRF" },
-        { title: "Schlechte Nachricht: Konrad Laimer muss am Sprunggelenk operiert werden und fällt rund drei Monate aus", date: "2026-11-29", source: "ZDFheute" },
-        { title: "Kimmich ist nach seiner Roten Karte in der Bundesliga gesperrt – im DFB-Pokal gegen Hertha am Dienstag darf er aber wohl spielen", date: "2026-11-29", source: "ZDFheute" }
+        { title: "Schlechte Nachricht: Konrad Laimer muss am Sprunggelenk operiert werden und fällt rund drei Monate aus", date: "2026-11-29", source: "ZDFheute" }
       ]
     },
 

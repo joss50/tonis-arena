@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-02T06:34:07+01:00",
+  updated: "2026-12-03T06:33:48+01:00",
   owner: "Toni",
   sections: [
     {
@@ -75,18 +75,17 @@ window.ARENA_DATA = {
       status: [
         { label: "Torneo Clausura", value: "Halbfinale", detail: "gegen Rosario Central in Rosario · Finale am 12.12. in La Plata" },
         { label: "Copa Sudamericana", value: "Sieger! 🏆", detail: "2:0 im Finale gegen Atlético Mineiro" },
-        { label: "Copa Argentina", value: "Finale", detail: "gegen Platense · bei uns Do 3.12. um 0:00 Uhr" }
+        { label: "Copa Argentina", value: "Sieger! 🏆", detail: "3:0 im Finale gegen Platense · schon der 3. Titel in etwa 25 Tagen" }
       ],
       fixtures: [
-        { start: "2026-12-03T00:00:00+01:00", comp: "Copa Argentina · FINALE", home: "Boca Juniors", away: "Platense", venue: "Estadio Único Madre de Ciudades, Santiago del Estero", tv: ["TyC Sports (Argentinien)"], note: "Mi 2.12. um 20:00 Uhr Argentinien – bei uns Do 3.12. um Mitternacht · Der Sieger darf 2027 in der Copa Libertadores spielen · in Deutschland kein TV-Sender" },
         { start: "2026-12-06T22:00:00+01:00", tbc: true, comp: "Torneo Clausura · Halbfinale", home: "Rosario Central", away: "Boca Juniors", venue: "Gigante de Arroyito, Rosario", tv: ["TV Argentinien: noch offen"], note: "Tag und Uhrzeit noch NICHT festgelegt – Rosario möchte Sonntag 6.12., Boca lieber Montag 7.12.; die Liga entscheidet noch · nur ein Spiel, bei Gleichstand Verlängerung und Elfmeterschießen · Finale am Sa 12.12. in La Plata · in Deutschland kein TV-Sender" }
       ],
       results: [
+        { start: "2026-12-03T00:00:00+01:00", comp: "Copa Argentina · FINALE", home: "Boca Juniors", away: "Platense", score: "3:0", outcome: "S", note: "Tore: Villa, Velasco, Bareiro – Boca gewinnt die Copa Argentina und spielt 2027 in der Copa Libertadores!" },
         { start: "2026-11-30T00:30:00+01:00", comp: "Torneo Clausura · Viertelfinale", home: "Boca Juniors", away: "Gimnasia La Plata", score: "1:0 n.V.", outcome: "S", note: "Kopfballtor von Enner Valencia in der Verlängerung – Boca steht im Halbfinale!" },
         { start: "2026-11-26T01:00:00+01:00", comp: "Torneo Clausura · Achtelfinale", home: "Boca Juniors", away: "Independiente Rivadavia", score: "2:0", outcome: "S", note: "Tore: Paredes (Elfmeter), Merentiel – Boca steht im Viertelfinale!" },
         { start: "2026-11-21T23:30:00+01:00", comp: "Copa Sudamericana · FINALE", home: "Boca Juniors", away: "Atlético Mineiro", score: "2:0", outcome: "S", note: "Tore: Ascacíbar, Merentiel – Boca gewinnt zum 3. Mal die Copa Sudamericana!" },
         { start: "2026-11-14T23:00:00+01:00", comp: "Copa Argentina · Halbfinale", home: "Boca Juniors", away: "Banfield", score: "3:0", outcome: "S", note: "Tore: Ascacíbar, Villa, Lozano – Boca steht im Finale!" },
-        { start: "2026-11-07T21:30:00+01:00", comp: "Torneo Clausura", home: "Boca Juniors", away: "Defensa y Justicia", score: "1:0", outcome: "S", note: "Enner Valencia in der 95. Minute – Boca ist Meister!" }
       ],
       tables: [
         {
@@ -112,7 +111,7 @@ window.ARENA_DATA = {
       ],
       news: [
         { title: "Boca schlägt Gimnasia 1:0 nach Verlängerung – Enner Valencia trifft per Kopf, im Halbfinale wartet Rosario Central", date: "2026-11-29", source: "La Nación" },
-        { title: "Copa-Argentina-Finale gegen Platense: Mittwoch um 20 Uhr in Santiago del Estero, live bei TyC Sports – bei uns ist es dann Mitternacht", date: "2026-11-30", source: "La Número 12" },
+        { title: "Boca ist Copa-Argentina-Sieger: 3:0 gegen Platense in Santiago del Estero – Tore von Villa, Velasco und Bareiro", date: "2026-12-03", source: "La Nación" },
         { title: "Halbfinale in Rosario: Termin noch offen – Central will Sonntag, Boca lieber Montag. Das andere Halbfinale: River gegen Independiente im Monumental", date: "2026-11-30", source: "Cadena 3" }
       ]
     },
@@ -131,7 +130,10 @@ window.ARENA_DATA = {
       ],
       fixtures: [
         { start: "2026-12-05T15:00:00+01:00", comp: "Qualifying", title: "Großer Preis von Abu Dhabi", venue: "Yas Marina Circuit", tv: ["Sky"] },
-        { start: "2026-12-06T14:00:00+01:00", comp: "Rennen · Saisonfinale", title: "Großer Preis von Abu Dhabi", venue: "Yas Marina Circuit", tv: ["Sky"] }
+        { start: "2026-12-06T14:00:00+01:00", comp: "Rennen · Saisonfinale", title: "Großer Preis von Abu Dhabi", venue: "Yas Marina Circuit", tv: ["Sky"] },
+        { start: "2027-02-18T20:00:00+01:00", tbc: true, comp: "Saisoneröffnung 2027", title: "Show in Mailand", venue: "Mailand", tv: [], note: "Alle Teams starten gemeinsam in die neue Saison · Uhrzeit noch offen" },
+        { start: "2027-02-24T09:00:00+01:00", tbc: true, comp: "Testfahrten (4 Tage bis 27.2.)", title: "Vorsaison-Test Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Uhrzeit und TV noch offen" },
+        { start: "2027-03-14T16:00:00+01:00", tbc: true, comp: "Rennen · Saisonstart 2027", title: "Großer Preis von Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Uhrzeit und TV noch offen" }
       ],
       results: [
         { start: "2026-11-29T17:00:00+01:00", comp: "GP Katar", title: "1. Antonelli · 2. Russell · 3. Piastri · 4. Verstappen · 5. Norris · 6. Hamilton", outcome: "R", note: "Russell führt lange, verliert aber durch ein Trümmerteil am Auto beim Boxenstopp den Sieg" },

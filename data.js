@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-03T06:33:48+01:00",
+  updated: "2026-12-04T06:33:37+01:00",
   owner: "Toni",
   sections: [
     {
@@ -73,12 +73,12 @@ window.ARENA_DATA = {
       tagline: "La Mitad Más Uno",
       colors: { primary: "#F2C230", secondary: "#0B3D91", glow: "rgba(242,194,48,.30)" },
       status: [
-        { label: "Torneo Clausura", value: "Halbfinale", detail: "gegen Rosario Central in Rosario · Finale am 12.12. in La Plata" },
+        { label: "Torneo Clausura", value: "Halbfinale", detail: "gegen Rosario Central in Rosario (So 6.12., 22 Uhr argentinische Zeit) · Finale am 12.12. in La Plata" },
         { label: "Copa Sudamericana", value: "Sieger! 🏆", detail: "2:0 im Finale gegen Atlético Mineiro" },
         { label: "Copa Argentina", value: "Sieger! 🏆", detail: "3:0 im Finale gegen Platense · schon der 3. Titel in etwa 25 Tagen" }
       ],
       fixtures: [
-        { start: "2026-12-06T22:00:00+01:00", tbc: true, comp: "Torneo Clausura · Halbfinale", home: "Rosario Central", away: "Boca Juniors", venue: "Gigante de Arroyito, Rosario", tv: ["TV Argentinien: noch offen"], note: "Tag und Uhrzeit noch NICHT festgelegt – Rosario möchte Sonntag 6.12., Boca lieber Montag 7.12.; die Liga entscheidet noch · nur ein Spiel, bei Gleichstand Verlängerung und Elfmeterschießen · Finale am Sa 12.12. in La Plata · in Deutschland kein TV-Sender" }
+        { start: "2026-12-07T02:00:00+01:00", comp: "Torneo Clausura · Halbfinale", home: "Rosario Central", away: "Boca Juniors", venue: "Gigante de Arroyito, Rosario", tv: ["TV Argentinien: noch offen"], note: "Anpfiff Sonntag 6.12. um 22:00 Uhr argentinischer Zeit = Montag 7.12. um 2:00 Uhr nachts bei uns (Liga hat den Termin bestätigt) · nur ein Spiel, bei Gleichstand Verlängerung und Elfmeterschießen · Finale am Sa 12.12. in La Plata · in Deutschland kein TV-Sender" },
       ],
       results: [
         { start: "2026-12-03T00:00:00+01:00", comp: "Copa Argentina · FINALE", home: "Boca Juniors", away: "Platense", score: "3:0", outcome: "S", note: "Tore: Villa, Velasco, Bareiro – Boca gewinnt die Copa Argentina und spielt 2027 in der Copa Libertadores!" },
@@ -112,7 +112,7 @@ window.ARENA_DATA = {
       news: [
         { title: "Boca schlägt Gimnasia 1:0 nach Verlängerung – Enner Valencia trifft per Kopf, im Halbfinale wartet Rosario Central", date: "2026-11-29", source: "La Nación" },
         { title: "Boca ist Copa-Argentina-Sieger: 3:0 gegen Platense in Santiago del Estero – Tore von Villa, Velasco und Bareiro", date: "2026-12-03", source: "La Nación" },
-        { title: "Halbfinale in Rosario: Termin noch offen – Central will Sonntag, Boca lieber Montag. Das andere Halbfinale: River gegen Independiente im Monumental", date: "2026-11-30", source: "Cadena 3" }
+        { title: "Halbfinale in Rosario ist angesetzt: Sonntag 22 Uhr argentinische Zeit (Montag 2 Uhr bei uns). Das andere Halbfinale: River gegen Independiente im Monumental", date: "2026-11-30", source: "Cadena 3" }
       ]
     },
 

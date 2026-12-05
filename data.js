@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-04T06:33:37+01:00",
+  updated: "2026-12-05T06:33:32+01:00",
   owner: "Toni",
   sections: [
     {
@@ -18,7 +18,7 @@ window.ARENA_DATA = {
         { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – Gegner im Viertelfinale wird noch ausgelost" }
       ],
       fixtures: [
-        { start: "2026-12-04T20:30:00+01:00", comp: "Bundesliga · 12. Spieltag", home: "FC Bayern", away: "SC Paderborn 07", venue: "Allianz Arena", tv: ["Sky"] },
+        { start: "2026-12-05T15:30:00+01:00", tbc: true, comp: "Bundesliga · 12. Spieltag", home: "FC Bayern", away: "SC Paderborn 07", venue: "Allianz Arena", tv: ["Sky"], note: "Heute Nachmittag! Anstoß laut bundesliga.com Samstag 15:30 Uhr · Sender wahrscheinlich Sky (noch nicht bestätigt)" },
         { start: "2026-12-08T21:00:00+01:00", comp: "Champions League · 6. Spieltag", home: "FC Bayern", away: "Slavia Prag", venue: "Allianz Arena", tv: ["Prime Video"] },
         { start: "2026-12-13T17:30:00+01:00", comp: "Bundesliga · 13. Spieltag", home: "TSG Hoffenheim", away: "FC Bayern", venue: "PreZero Arena", tv: ["DAZN"] },
         { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", venue: "Allianz Arena", tv: ["Sky", "SAT.1"] },
@@ -129,7 +129,7 @@ window.ARENA_DATA = {
         { label: "Kampf um Platz 2", value: "Verstappen", detail: "316 Pkt · 34 vor Russell · Finale in Abu Dhabi" }
       ],
       fixtures: [
-        { start: "2026-12-05T15:00:00+01:00", comp: "Qualifying", title: "Großer Preis von Abu Dhabi", venue: "Yas Marina Circuit", tv: ["Sky"] },
+        { start: "2026-12-05T15:00:00+01:00", comp: "Qualifying", title: "Großer Preis von Abu Dhabi", venue: "Yas Marina Circuit", tv: ["Sky"], note: "Heute! Das Rennen ist morgen um 14:00 Uhr" },
         { start: "2026-12-06T14:00:00+01:00", comp: "Rennen · Saisonfinale", title: "Großer Preis von Abu Dhabi", venue: "Yas Marina Circuit", tv: ["Sky"] },
         { start: "2027-02-18T20:00:00+01:00", tbc: true, comp: "Saisoneröffnung 2027", title: "Show in Mailand", venue: "Mailand", tv: [], note: "Alle Teams starten gemeinsam in die neue Saison · Uhrzeit noch offen" },
         { start: "2027-02-24T09:00:00+01:00", tbc: true, comp: "Testfahrten (4 Tage bis 27.2.)", title: "Vorsaison-Test Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Uhrzeit und TV noch offen" },

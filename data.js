@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-06T06:33:32+01:00",
+  updated: "2026-12-07T06:33:37+01:00",
   owner: "Toni",
   sections: [
     {
@@ -72,19 +72,19 @@ window.ARENA_DATA = {
       tagline: "La Mitad Más Uno",
       colors: { primary: "#F2C230", secondary: "#0B3D91", glow: "rgba(242,194,48,.30)" },
       status: [
-        { label: "Torneo Clausura", value: "Halbfinale", detail: "gegen Rosario Central in Rosario (So 6.12., 22 Uhr argentinische Zeit) · Finale am 12.12. in La Plata" },
+        { label: "Torneo Clausura", value: "Aus im Halbfinale", detail: "0:2 bei Rosario Central – das Finale spielt Rosario gegen River am 12.12. in La Plata" },
         { label: "Copa Sudamericana", value: "Sieger! 🏆", detail: "2:0 im Finale gegen Atlético Mineiro" },
         { label: "Copa Argentina", value: "Sieger! 🏆", detail: "3:0 im Finale gegen Platense · schon der 3. Titel in etwa 25 Tagen" }
       ],
       fixtures: [
-        { start: "2026-12-07T02:00:00+01:00", comp: "Torneo Clausura · Halbfinale", home: "Rosario Central", away: "Boca Juniors", venue: "Gigante de Arroyito, Rosario", tv: ["TV Argentinien: noch offen"], note: "Anpfiff Sonntag 6.12. um 22:00 Uhr argentinischer Zeit = Montag 7.12. um 2:00 Uhr nachts bei uns (Liga hat den Termin bestätigt) · nur ein Spiel, bei Gleichstand Verlängerung und Elfmeterschießen · Finale am Sa 12.12. in La Plata · in Deutschland kein TV-Sender" },
+        // Bocas nächste Pflichtspiele (Copa Libertadores 2027) sind noch nicht terminiert
       ],
       results: [
+        { start: "2026-12-07T02:00:00+01:00", comp: "Torneo Clausura · Halbfinale", home: "Rosario Central", away: "Boca Juniors", score: "2:0", outcome: "N", note: "Di María trifft per Elfmeter (10. Minute), Pizarro legt nach – Boca verpasst das Finale, die Copa-Titel bleiben" },
         { start: "2026-12-03T00:00:00+01:00", comp: "Copa Argentina · FINALE", home: "Boca Juniors", away: "Platense", score: "3:0", outcome: "S", note: "Tore: Villa, Velasco, Bareiro – Boca gewinnt die Copa Argentina und spielt 2027 in der Copa Libertadores!" },
         { start: "2026-11-30T00:30:00+01:00", comp: "Torneo Clausura · Viertelfinale", home: "Boca Juniors", away: "Gimnasia La Plata", score: "1:0 n.V.", outcome: "S", note: "Kopfballtor von Enner Valencia in der Verlängerung – Boca steht im Halbfinale!" },
         { start: "2026-11-26T01:00:00+01:00", comp: "Torneo Clausura · Achtelfinale", home: "Boca Juniors", away: "Independiente Rivadavia", score: "2:0", outcome: "S", note: "Tore: Paredes (Elfmeter), Merentiel – Boca steht im Viertelfinale!" },
         { start: "2026-11-21T23:30:00+01:00", comp: "Copa Sudamericana · FINALE", home: "Boca Juniors", away: "Atlético Mineiro", score: "2:0", outcome: "S", note: "Tore: Ascacíbar, Merentiel – Boca gewinnt zum 3. Mal die Copa Sudamericana!" },
-        { start: "2026-11-14T23:00:00+01:00", comp: "Copa Argentina · Halbfinale", home: "Boca Juniors", away: "Banfield", score: "3:0", outcome: "S", note: "Tore: Ascacíbar, Villa, Lozano – Boca steht im Finale!" },
       ],
       tables: [
         {
@@ -111,7 +111,7 @@ window.ARENA_DATA = {
       news: [
         { title: "Boca schlägt Gimnasia 1:0 nach Verlängerung – Enner Valencia trifft per Kopf, im Halbfinale wartet Rosario Central", date: "2026-11-29", source: "La Nación" },
         { title: "Boca ist Copa-Argentina-Sieger: 3:0 gegen Platense in Santiago del Estero – Tore von Villa, Velasco und Bareiro", date: "2026-12-03", source: "La Nación" },
-        { title: "Halbfinale in Rosario ist angesetzt: Sonntag 22 Uhr argentinische Zeit (Montag 2 Uhr bei uns). Das andere Halbfinale: River gegen Independiente im Monumental", date: "2026-11-30", source: "Cadena 3" }
+        { title: "Rosario Central gewinnt 2:0 gegen Boca und trifft im Finale auf River (Sa 12.12., La Plata) – River schlug Independiente 6:1", date: "2026-12-07", source: "ESPN / Los Andes" }
       ]
     },
 
@@ -120,29 +120,28 @@ window.ARENA_DATA = {
       name: "Formel 1",
       short: "F1",
       kind: "racing",
-      tagline: "Saison 2026 · nur noch das Finale",
+      tagline: "Saison 2026 beendet · Pause bis 2027",
       colors: { primary: "#E10600", secondary: "#C9CED6", glow: "rgba(225,6,0,.30)" },
       status: [
         { label: "Weltmeister 2026", value: "K. Antonelli", detail: "Mercedes · 427 Punkte · 10 Saisonsiege" },
         { label: "Konstrukteure", value: "Mercedes", detail: "Weltmeister · 709 Punkte" },
-        { label: "Kampf um Platz 2", value: "Verstappen", detail: "316 Pkt · 34 vor Russell · Finale in Abu Dhabi" }
+        { label: "Finale Abu Dhabi", value: "Verstappen siegt", detail: "Piastri 2., Antonelli 3. · Russell wird Gesamt-Dritter" }
       ],
       fixtures: [
-        { start: "2026-12-06T14:00:00+01:00", comp: "Rennen · Saisonfinale", title: "Großer Preis von Abu Dhabi", venue: "Yas Marina Circuit", tv: ["Sky"], note: "Heute! Hadjar startet von der Pole, daneben Antonelli und Russell" },
         { start: "2027-02-18T20:00:00+01:00", tbc: true, comp: "Saisoneröffnung 2027", title: "Show in Mailand", venue: "Mailand", tv: [], note: "Alle Teams starten gemeinsam in die neue Saison · Uhrzeit noch offen" },
         { start: "2027-02-24T09:00:00+01:00", tbc: true, comp: "Testfahrten (4 Tage bis 27.2.)", title: "Vorsaison-Test Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Uhrzeit und TV noch offen" },
         { start: "2027-03-14T16:00:00+01:00", tbc: true, comp: "Rennen · Saisonstart 2027", title: "Großer Preis von Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Uhrzeit und TV noch offen" }
       ],
       results: [
+        { start: "2026-12-06T14:00:00+01:00", comp: "GP Abu Dhabi · Saisonfinale", title: "1. Verstappen · 2. Piastri · 3. Antonelli · 5. Russell", outcome: "R", note: "Verstappen überholt Piastri in der vorletzten Runde und gewinnt in Abu Dhabi zum 6. Mal – sein 5. Sieg 2026" },
         { start: "2026-12-05T15:00:00+01:00", comp: "Qualifying Abu Dhabi", title: "1. Hadjar · 2. Antonelli · 3. Russell · 4. Verstappen · 5. Piastri · 6. Hamilton", outcome: "R", note: "Isack Hadjar holt seine erste Pole in 1:23,956 – Norris 7., Leclerc 8." },
         { start: "2026-11-29T17:00:00+01:00", comp: "GP Katar", title: "1. Antonelli · 2. Russell · 3. Piastri · 4. Verstappen · 5. Norris · 6. Hamilton", outcome: "R", note: "Russell führt lange, verliert aber durch ein Trümmerteil am Auto beim Boxenstopp den Sieg" },
         { start: "2026-11-28T19:00:00+01:00", comp: "Qualifying Katar", title: "1. Russell · 2. Antonelli · 3. Norris · 4. Piastri · 5. Hadjar · 6. Verstappen", outcome: "R", note: "Russell holt die Pole in 1:21,695 – Leclerc 7., Hamilton 9." },
         { start: "2026-11-22T05:00:00+01:00", comp: "GP Las Vegas", title: "1. Verstappen · 2. Norris · 3. Piastri · 4. Antonelli", outcome: "R", note: "Russell crasht in die Mauer, Ferrari-Duo kollidiert" },
-        { start: "2026-11-08T18:00:00+01:00", comp: "GP São Paulo", title: "1. Norris · 2. Verstappen · 4. Russell · 5. Antonelli", outcome: "R", note: "Mercedes holt den Konstrukteurs-Titel" }
       ],
       tables: [
         {
-          title: "Fahrer-WM 2026 · nach Katar",
+          title: "Fahrer-WM 2026 · nach Katar (Abu Dhabi noch nicht eingearbeitet)",
           cols: ["Team", "Pkt"],
           preview: 6,
           rows: [
@@ -159,7 +158,7 @@ window.ARENA_DATA = {
           ]
         },
         {
-          title: "Konstrukteurs-WM 2026 · nach Katar",
+          title: "Konstrukteurs-WM 2026 · nach Katar (Abu Dhabi noch nicht eingearbeitet)",
           cols: ["Pkt"],
           preview: 5,
           rows: [
@@ -179,7 +178,7 @@ window.ARENA_DATA = {
       ],
       news: [
         { title: "Weltmeister Antonelli gewinnt in Katar – sein 10. Saisonsieg! Mercedes feiert einen Doppelsieg", date: "2026-11-29", source: "formula1.com" },
-        { title: "Pech für Russell: Ein Trümmerteil klemmt im Unterboden, der Boxenstopp dauert über 10 Sekunden – so verliert er die Führung", date: "2026-11-29", source: "Sky Sports" },
+        { title: "Verstappen gewinnt das Finale in Abu Dhabi: Überholmanöver gegen Piastri in der vorletzten Runde", date: "2026-12-06", source: "formula1.com" },
         { title: "Erste Pole für Isack Hadjar! Der Red-Bull-Fahrer schlägt Weltmeister Antonelli im Qualifying von Abu Dhabi", date: "2026-12-05", source: "the-race.com" }
       ]
     }

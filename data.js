@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-07T06:33:37+01:00",
+  updated: "2026-12-08T06:33:29+01:00",
   owner: "Toni",
   sections: [
     {
@@ -19,9 +19,10 @@ window.ARENA_DATA = {
       ],
       fixtures: [
         { start: "2026-12-08T21:00:00+01:00", comp: "Champions League · 6. Spieltag", home: "FC Bayern", away: "Slavia Prag", venue: "Allianz Arena", tv: ["Prime Video"] },
-        { start: "2026-12-13T17:30:00+01:00", comp: "Bundesliga · 13. Spieltag", home: "TSG Hoffenheim", away: "FC Bayern", venue: "PreZero Arena", tv: ["DAZN"] },
-        { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", venue: "Allianz Arena", tv: ["Sky", "SAT.1"] },
-        { start: "2027-01-05T18:15:00+01:00", comp: "Testspiel", home: "FC Bayern", away: "Ajax Amsterdam", venue: "Nairobi (Kenia)", tv: ["ProSieben", "FC Bayern.tv plus"] }
+        { start: "2026-12-12T15:30:00+01:00", tbc: true, comp: "Bundesliga · 13. Spieltag", home: "TSG Hoffenheim", away: "FC Bayern", venue: "SNP Arena, Sinsheim", tv: [], note: "Samstag 15:30 · Sender noch offen" },
+        { start: "2026-12-19T15:30:00+01:00", tbc: true, comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", venue: "Allianz Arena", tv: [], note: "Uhrzeit und Sender noch nicht sicher" },
+        { start: "2027-01-05T18:15:00+01:00", comp: "Testspiel", home: "FC Bayern", away: "Ajax Amsterdam", venue: "Nairobi (Kenia)", tv: ["ProSieben", "FC Bayern.tv plus"] },
+        { start: "2027-01-13T20:30:00+01:00", comp: "Bundesliga · 15. Spieltag", home: "FC Bayern", away: "Bayer Leverkusen", venue: "Allianz Arena", tv: [] }
       ],
       results: [
         { start: "2026-12-04T20:30:00+01:00", comp: "Bundesliga · 12. Spieltag", home: "FC Bayern", away: "SC Paderborn 07", score: "1:0", outcome: "S", note: "Tor: Olise (11. Minute) – Torwart Ulreich hält den Sieg fest, Bayern steht wieder ganz oben" },

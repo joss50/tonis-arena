@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-08T06:33:29+01:00",
+  updated: "2026-12-09T06:33:27+01:00",
   owner: "Toni",
   sections: [
     {
@@ -13,54 +13,40 @@ window.ARENA_DATA = {
       tagline: "Mia san mia",
       colors: { primary: "#DC052D", secondary: "#0066B2", glow: "rgba(220,5,45,.35)" },
       status: [
-        { label: "Bundesliga", value: "Platz 1", detail: "26 Pkt · 12 Spiele · 1:0 gegen Paderborn – vorerst Tabellenführer vor Leverkusen (25) und Freiburg (24)" },
-        { label: "Champions League", value: "8 Punkte", detail: "5 Spiele · 1:2 in Lille – erste Niederlage der Saison" },
+        { label: "Bundesliga", value: "Platz 2", detail: "26 Pkt · 12 Spiele · Tordifferenz +21 (beste der Liga) · nur 1 Punkt hinter Dortmund (27)" },
+        { label: "Champions League", value: "8 Punkte", detail: "6 Spiele · 3:5 gegen Slavia Prag – die direkte Qualifikation fürs Achtelfinale ist fast außer Reichweite" },
         { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – Gegner im Viertelfinale wird noch ausgelost" }
       ],
       fixtures: [
-        { start: "2026-12-08T21:00:00+01:00", comp: "Champions League · 6. Spieltag", home: "FC Bayern", away: "Slavia Prag", venue: "Allianz Arena", tv: ["Prime Video"] },
         { start: "2026-12-12T15:30:00+01:00", tbc: true, comp: "Bundesliga · 13. Spieltag", home: "TSG Hoffenheim", away: "FC Bayern", venue: "SNP Arena, Sinsheim", tv: [], note: "Samstag 15:30 · Sender noch offen" },
         { start: "2026-12-19T15:30:00+01:00", tbc: true, comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", venue: "Allianz Arena", tv: [], note: "Uhrzeit und Sender noch nicht sicher" },
         { start: "2027-01-05T18:15:00+01:00", comp: "Testspiel", home: "FC Bayern", away: "Ajax Amsterdam", venue: "Nairobi (Kenia)", tv: ["ProSieben", "FC Bayern.tv plus"] },
         { start: "2027-01-13T20:30:00+01:00", comp: "Bundesliga · 15. Spieltag", home: "FC Bayern", away: "Bayer Leverkusen", venue: "Allianz Arena", tv: [] }
       ],
       results: [
+        { start: "2026-12-08T21:00:00+01:00", comp: "Champions League · 6. Spieltag", home: "FC Bayern", away: "Slavia Prag", score: "3:5", outcome: "N", note: "Tore: Ito, Karl, Olise · Slavia führt zur Pause 3:1 und gewinnt in München – eine bittere Heimniederlage" },
         { start: "2026-12-04T20:30:00+01:00", comp: "Bundesliga · 12. Spieltag", home: "FC Bayern", away: "SC Paderborn 07", score: "1:0", outcome: "S", note: "Tor: Olise (11. Minute) – Torwart Ulreich hält den Sieg fest, Bayern steht wieder ganz oben" },
         { start: "2026-12-01T20:45:00+01:00", comp: "DFB-Pokal · Achtelfinale", home: "FC Bayern", away: "Hertha BSC", score: "6:1", outcome: "S", note: "Olise, Pavlovic (3 Tore), Bischof und ein Eigentor – Bayern steht im Viertelfinale! Upamecano humpelt spät vom Platz" },
         { start: "2026-11-28T15:30:00+01:00", comp: "Bundesliga", home: "Hamburger SV", away: "FC Bayern", score: "0:0", outcome: "U", note: "Kimmich sieht kurz vor der Pause Rot – Bayern spielt die 2. Halbzeit zu zehnt" },
-        { start: "2026-11-25T21:00:00+01:00", comp: "Champions League", home: "LOSC Lille", away: "FC Bayern", score: "2:1", outcome: "N", note: "Tor: Upamecano · Lille dreht das Spiel durch Ueda und ein unglückliches Eigentor" },
-        { start: "2026-11-20T20:30:00+01:00", comp: "Bundesliga", home: "FC Bayern", away: "1. FC Köln", score: "1:1", outcome: "U", note: "Tor: Nathaniel Brown · Harry Kane verletzt ausgewechselt" }
+        { start: "2026-11-25T21:00:00+01:00", comp: "Champions League", home: "LOSC Lille", away: "FC Bayern", score: "2:1", outcome: "N", note: "Tor: Upamecano · Lille dreht das Spiel durch Ueda und ein unglückliches Eigentor" }
       ],
       tables: [
         {
-          title: "Bundesliga 2026/27 · Stand nach dem 11. Spieltag (12. noch nicht eingearbeitet)",
+          title: "Bundesliga 2026/27 · Stand nach dem 12. Spieltag (nur die gesicherten Top-Plätze)",
           cols: ["Pkt", "Diff"],
-          preview: 6,
+          preview: 5,
           rows: [
-            { pos: 1, name: "Borussia Dortmund", v: [24, "+9"] },
-            { pos: 2, name: "FC Bayern", v: [23, "+20"], me: true },
-            { pos: 3, name: "SC Freiburg", v: [23, "+11"] },
-            { pos: 4, name: "RB Leipzig", v: [22, "+18"] },
-            { pos: 5, name: "Bayer Leverkusen", v: [22, "+8"] },
-            { pos: 6, name: "Werder Bremen", v: [19, "+6"] },
-            { pos: 7, name: "Eintracht Frankfurt", v: [16, "-4"] },
-            { pos: 8, name: "FC Augsburg", v: [15, "+6"] },
-            { pos: 9, name: "VfB Stuttgart", v: [14, "0"] },
-            { pos: 10, name: "1. FC Köln", v: [13, "+1"] },
-            { pos: 11, name: "SC Paderborn", v: [13, "0"] },
-            { pos: 12, name: "Mainz 05", v: [13, "-2"] },
-            { pos: 13, name: "SV Elversberg", v: [13, "-7"] },
-            { pos: 14, name: "Hamburger SV", v: [13, "-14"] },
-            { pos: 15, name: "TSG Hoffenheim", v: [12, "-6"] },
-            { pos: 16, name: "FC Schalke 04", v: [7, "-13"] },
-            { pos: 17, name: "Union Berlin", v: [7, "-19"] },
-            { pos: 18, name: "Mönchengladbach", v: [5, "-14"] }
+            { pos: 1, name: "Borussia Dortmund", v: [27, "+10"] },
+            { pos: 2, name: "FC Bayern", v: [26, "+21"], me: true },
+            { pos: 3, name: "Bayer Leverkusen", v: [25, "+10"] },
+            { pos: 4, name: "SC Freiburg", v: [24, "+11"] },
+            { pos: 5, name: "RB Leipzig", v: [22, "?"] }
           ]
         }
       ],
       news: [
+        { title: "Blamage in der Champions League: Bayern verliert zu Hause 3:5 gegen Slavia Prag", date: "2026-12-09", source: "ZDFheute" },
         { title: "Bayern gewinnt im DFB-Pokal 6:1 gegen Hertha BSC – Pavlovic schießt drei Tore, Bayern ist im Viertelfinale", date: "2026-12-02", source: "Sportschau" },
-        { title: "Leverkusen gewinnt 2:1 in Dortmund – erste Liga-Niederlage für den BVB. Bayern bleibt nur 1 Punkt hinter Platz 1", date: "2026-11-29", source: "SRF" },
         { title: "Bayern gewinnt 1:0 gegen Paderborn: Olise trifft früh, Ulreich hält den Sieg fest – Bayern ist wieder Tabellenführer", date: "2026-12-05", source: "Sky Sport" }
       ]
     },

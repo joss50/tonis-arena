@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-09T06:33:27+01:00",
+  updated: "2026-12-10T06:33:29+01:00",
   owner: "Toni",
   sections: [
     {
@@ -18,10 +18,12 @@ window.ARENA_DATA = {
         { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – Gegner im Viertelfinale wird noch ausgelost" }
       ],
       fixtures: [
-        { start: "2026-12-12T15:30:00+01:00", tbc: true, comp: "Bundesliga · 13. Spieltag", home: "TSG Hoffenheim", away: "FC Bayern", venue: "SNP Arena, Sinsheim", tv: [], note: "Samstag 15:30 · Sender noch offen" },
-        { start: "2026-12-19T15:30:00+01:00", tbc: true, comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", venue: "Allianz Arena", tv: [], note: "Uhrzeit und Sender noch nicht sicher" },
+        { start: "2026-12-13T17:30:00+01:00", comp: "Bundesliga · 13. Spieltag", home: "TSG Hoffenheim", away: "FC Bayern", venue: "SNP Arena, Sinsheim", tv: [], note: "Sonntag 17:30 · Sender noch offen (Sonntag meist DAZN)" },
+        { start: "2026-12-13T17:20:00+01:00", tbc: true, comp: "DFB-Pokal · Auslosung Viertelfinale", title: "Wer wird Bayerns Gegner?", venue: "Dortmund", tv: ["Das Erste", "Joyn"], note: "Spiele am 2./3. oder 9./10. Februar 2027" },
+        { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", venue: "Allianz Arena", tv: [], note: "Freitag 20:30 · Sender noch offen (Freitag meist Sky)" },
         { start: "2027-01-05T18:15:00+01:00", comp: "Testspiel", home: "FC Bayern", away: "Ajax Amsterdam", venue: "Nairobi (Kenia)", tv: ["ProSieben", "FC Bayern.tv plus"] },
-        { start: "2027-01-13T20:30:00+01:00", comp: "Bundesliga · 15. Spieltag", home: "FC Bayern", away: "Bayer Leverkusen", venue: "Allianz Arena", tv: [] }
+        { start: "2027-01-09T15:30:00+01:00", tbc: true, comp: "Bundesliga · 15. Spieltag", home: "Borussia Mönchengladbach", away: "FC Bayern", venue: "Borussia-Park", tv: [], note: "Uhrzeit und Sender noch offen" },
+        { start: "2027-01-13T20:30:00+01:00", tbc: true, comp: "Bundesliga · 16. Spieltag", home: "FC Bayern", away: "Bayer Leverkusen", venue: "Allianz Arena", tv: [] }
       ],
       results: [
         { start: "2026-12-08T21:00:00+01:00", comp: "Champions League · 6. Spieltag", home: "FC Bayern", away: "Slavia Prag", score: "3:5", outcome: "N", note: "Tore: Ito, Karl, Olise · Slavia führt zur Pause 3:1 und gewinnt in München – eine bittere Heimniederlage" },
@@ -110,8 +112,8 @@ window.ARENA_DATA = {
       tagline: "Saison 2026 beendet · Pause bis 2027",
       colors: { primary: "#E10600", secondary: "#C9CED6", glow: "rgba(225,6,0,.30)" },
       status: [
-        { label: "Weltmeister 2026", value: "K. Antonelli", detail: "Mercedes · 427 Punkte · 10 Saisonsiege" },
-        { label: "Konstrukteure", value: "Mercedes", detail: "Weltmeister · 709 Punkte" },
+        { label: "Weltmeister 2026", value: "K. Antonelli", detail: "Mercedes · 442 Punkte · Verstappen wird Zweiter (341)" },
+        { label: "Konstrukteure", value: "Mercedes", detail: "Weltmeister · 734 Punkte · Ferrari Zweiter (545)" },
         { label: "Finale Abu Dhabi", value: "Verstappen siegt", detail: "Piastri 2., Antonelli 3. · Russell wird Gesamt-Dritter" }
       ],
       fixtures: [
@@ -128,38 +130,24 @@ window.ARENA_DATA = {
       ],
       tables: [
         {
-          title: "Fahrer-WM 2026 · nach Katar (Abu Dhabi noch nicht eingearbeitet)",
+          title: "Fahrer-WM 2026 · Endstand (Top 5 gesichert)",
           cols: ["Team", "Pkt"],
-          preview: 6,
+          preview: 5,
           rows: [
-            { pos: 1, name: "Kimi Antonelli", v: ["Mercedes", 427], me: true },
-            { pos: 2, name: "Max Verstappen", v: ["Red Bull", 316] },
-            { pos: 3, name: "George Russell", v: ["Mercedes", 282] },
-            { pos: 4, name: "Lewis Hamilton", v: ["Ferrari", 275] },
-            { pos: 5, name: "Lando Norris", v: ["McLaren", 274] },
-            { pos: 6, name: "Charles Leclerc", v: ["Ferrari", 256] },
-            { pos: 7, name: "Oscar Piastri", v: ["McLaren", 182] },
-            { pos: 8, name: "Isack Hadjar", v: ["Red Bull", 126] },
-            { pos: 9, name: "Liam Lawson", v: ["Racing Bulls", 91] },
-            { pos: 10, name: "Pierre Gasly", v: ["Alpine", 52] }
+            { pos: 1, name: "Kimi Antonelli", v: ["Mercedes", 442], me: true },
+            { pos: 2, name: "Max Verstappen", v: ["Red Bull", 341] },
+            { pos: 3, name: "George Russell", v: ["Mercedes", 292] },
+            { pos: 4, name: "Lando Norris", v: ["McLaren", 286] },
+            { pos: 5, name: "Lewis Hamilton", v: ["Ferrari", 283] }
           ]
         },
         {
-          title: "Konstrukteurs-WM 2026 · nach Katar (Abu Dhabi noch nicht eingearbeitet)",
+          title: "Konstrukteurs-WM 2026 · Endstand (Platz 3/4 Red Bull und McLaren nur ca. 1 Punkt auseinander, noch umstritten)",
           cols: ["Pkt"],
-          preview: 5,
+          preview: 2,
           rows: [
-            { pos: 1, name: "Mercedes", v: [709], me: true },
-            { pos: 2, name: "Ferrari", v: [531] },
-            { pos: 3, name: "Red Bull Racing", v: [456] },
-            { pos: 4, name: "McLaren", v: [456] },
-            { pos: 5, name: "Racing Bulls", v: [116] },
-            { pos: 6, name: "Alpine", v: [87] },
-            { pos: 7, name: "Haas", v: [31] },
-            { pos: 8, name: "Audi", v: [29] },
-            { pos: 9, name: "Williams", v: [16] },
-            { pos: 10, name: "Aston Martin", v: [7] },
-            { pos: 11, name: "Cadillac", v: [0] }
+            { pos: 1, name: "Mercedes", v: [734], me: true },
+            { pos: 2, name: "Ferrari", v: [545] }
           ]
         }
       ],

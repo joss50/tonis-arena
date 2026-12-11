@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-10T06:33:29+01:00",
+  updated: "2026-12-11T06:33:44+01:00",
   owner: "Toni",
   sections: [
     {
@@ -18,7 +18,7 @@ window.ARENA_DATA = {
         { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – Gegner im Viertelfinale wird noch ausgelost" }
       ],
       fixtures: [
-        { start: "2026-12-13T17:30:00+01:00", comp: "Bundesliga · 13. Spieltag", home: "TSG Hoffenheim", away: "FC Bayern", venue: "SNP Arena, Sinsheim", tv: [], note: "Sonntag 17:30 · Sender noch offen (Sonntag meist DAZN)" },
+        { start: "2026-12-13T17:30:00+01:00", comp: "Bundesliga · 13. Spieltag", home: "TSG Hoffenheim", away: "FC Bayern", venue: "SNP Arena, Sinsheim", tv: ["DAZN"], note: "Sonntag 17:30 · Bei Bayern fehlen Kimmich (gesperrt) und Kane (Knöchel)" },
         { start: "2026-12-13T17:20:00+01:00", tbc: true, comp: "DFB-Pokal · Auslosung Viertelfinale", title: "Wer wird Bayerns Gegner?", venue: "Dortmund", tv: ["Das Erste", "Joyn"], note: "Spiele am 2./3. oder 9./10. Februar 2027" },
         { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", venue: "Allianz Arena", tv: [], note: "Freitag 20:30 · Sender noch offen (Freitag meist Sky)" },
         { start: "2027-01-05T18:15:00+01:00", comp: "Testspiel", home: "FC Bayern", away: "Ajax Amsterdam", venue: "Nairobi (Kenia)", tv: ["ProSieben", "FC Bayern.tv plus"] },
@@ -66,7 +66,8 @@ window.ARENA_DATA = {
         { label: "Copa Argentina", value: "Sieger! 🏆", detail: "3:0 im Finale gegen Platense · schon der 3. Titel in etwa 25 Tagen" }
       ],
       fixtures: [
-        // Bocas nächste Pflichtspiele (Copa Libertadores 2027) sind noch nicht terminiert
+        { start: "2027-02-17T01:00:00+01:00", tbc: true, comp: "Recopa Sudamericana · Hinspiel", home: "Boca Juniors", away: "Palmeiras", venue: "La Bombonera, Buenos Aires", tv: [], note: "Sudamericana-Sieger gegen Libertadores-Sieger · Termin vorläufig (Mi 17.2.), Uhrzeit und Sender offen" },
+        { start: "2027-02-24T01:00:00+01:00", tbc: true, comp: "Recopa Sudamericana · Rückspiel", home: "Palmeiras", away: "Boca Juniors", venue: "Allianz Parque, São Paulo", tv: [], note: "Termin vorläufig (Mi 24.2.), Uhrzeit und Sender offen" }
       ],
       results: [
         { start: "2026-12-07T02:00:00+01:00", comp: "Torneo Clausura · Halbfinale", home: "Rosario Central", away: "Boca Juniors", score: "2:0", outcome: "N", note: "Di María trifft per Elfmeter (10. Minute), Pizarro legt nach – Boca verpasst das Finale, die Copa-Titel bleiben" },
@@ -117,7 +118,7 @@ window.ARENA_DATA = {
         { label: "Finale Abu Dhabi", value: "Verstappen siegt", detail: "Piastri 2., Antonelli 3. · Russell wird Gesamt-Dritter" }
       ],
       fixtures: [
-        { start: "2027-02-18T20:00:00+01:00", tbc: true, comp: "Saisoneröffnung 2027", title: "Show in Mailand", venue: "Mailand", tv: [], note: "Alle Teams starten gemeinsam in die neue Saison · Uhrzeit noch offen" },
+        { start: "2027-02-18T20:00:00+01:00", tbc: true, comp: "Saisoneröffnung 2027", title: "Show in Mailand", venue: "Mailand", tv: [], note: "Alle Teams starten gemeinsam in die neue Saison · geplant 18.–20.2. · Uhrzeit noch offen" },
         { start: "2027-02-24T09:00:00+01:00", tbc: true, comp: "Testfahrten (4 Tage bis 27.2.)", title: "Vorsaison-Test Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Uhrzeit und TV noch offen" },
         { start: "2027-03-14T16:00:00+01:00", tbc: true, comp: "Rennen · Saisonstart 2027", title: "Großer Preis von Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Uhrzeit und TV noch offen" }
       ],

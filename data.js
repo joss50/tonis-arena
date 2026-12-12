@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-11T06:33:44+01:00",
+  updated: "2026-12-12T06:33:41+01:00",
   owner: "Toni",
   sections: [
     {
@@ -120,7 +120,7 @@ window.ARENA_DATA = {
       fixtures: [
         { start: "2027-02-18T20:00:00+01:00", tbc: true, comp: "Saisoneröffnung 2027", title: "Show in Mailand", venue: "Mailand", tv: [], note: "Alle Teams starten gemeinsam in die neue Saison · geplant 18.–20.2. · Uhrzeit noch offen" },
         { start: "2027-02-24T09:00:00+01:00", tbc: true, comp: "Testfahrten (4 Tage bis 27.2.)", title: "Vorsaison-Test Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Uhrzeit und TV noch offen" },
-        { start: "2027-03-14T16:00:00+01:00", tbc: true, comp: "Rennen · Saisonstart 2027", title: "Großer Preis von Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Uhrzeit und TV noch offen" }
+        { start: "2027-03-14T16:00:00+01:00", tbc: true, comp: "Rennen · Saisonstart 2027", title: "Großer Preis von Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Uhrzeit und TV noch offen · Wegen der Lage im Nahen Osten wird bis Jahresende endgültig entschieden, ob hier gestartet wird" }
       ],
       results: [
         { start: "2026-12-06T14:00:00+01:00", comp: "GP Abu Dhabi · Saisonfinale", title: "1. Verstappen · 2. Piastri · 3. Antonelli · 5. Russell", outcome: "R", note: "Verstappen überholt Piastri in der vorletzten Runde und gewinnt in Abu Dhabi zum 6. Mal – sein 5. Sieg 2026" },

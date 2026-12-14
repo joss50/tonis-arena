@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-13T06:33:51+01:00",
+  updated: "2026-12-14T06:33:43+01:00",
   owner: "Toni",
   sections: [
     {
@@ -13,28 +13,26 @@ window.ARENA_DATA = {
       tagline: "Mia san mia",
       colors: { primary: "#DC052D", secondary: "#0066B2", glow: "rgba(220,5,45,.35)" },
       status: [
-        { label: "Bundesliga", value: "Platz 2", detail: "26 Pkt · 12 Spiele · Tordifferenz +21 (beste der Liga) · nur 1 Punkt hinter Dortmund (27)" },
+        { label: "Bundesliga", value: "1:3 in Hoffenheim", detail: "Vor dem 13. Spieltag 26 Pkt (Platz 2, Dortmund 27) – die neue Tabelle ist noch nicht bestätigt" },
         { label: "Champions League", value: "8 Punkte", detail: "6 Spiele · 3:5 gegen Slavia Prag – die direkte Qualifikation fürs Achtelfinale ist fast außer Reichweite" },
-        { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – Gegner im Viertelfinale wird noch ausgelost" }
+        { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – Auslosung war am 13.12., Gegner hier noch nicht bestätigt" }
       ],
       fixtures: [
-        { start: "2026-12-13T17:30:00+01:00", comp: "Bundesliga · 13. Spieltag", home: "TSG Hoffenheim", away: "FC Bayern", venue: "SNP Arena, Sinsheim", tv: ["DAZN"], note: "Sonntag 17:30 · Bei Bayern fehlen Kimmich (gesperrt) und Kane (Knöchel)" },
-        { start: "2026-12-13T17:20:00+01:00", tbc: true, comp: "DFB-Pokal · Auslosung Viertelfinale", title: "Wer wird Bayerns Gegner?", venue: "Dortmund", tv: ["Das Erste", "Joyn"], note: "Spiele am 2./3. oder 9./10. Februar 2027" },
         { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", venue: "Allianz Arena", tv: [], note: "Freitag 20:30 · Sender noch offen (Freitag meist Sky)" },
         { start: "2027-01-05T18:15:00+01:00", comp: "Testspiel", home: "FC Bayern", away: "Ajax Amsterdam", venue: "Nairobi (Kenia)", tv: ["ProSieben", "FC Bayern.tv plus"] },
         { start: "2027-01-09T15:30:00+01:00", tbc: true, comp: "Bundesliga · 15. Spieltag", home: "Borussia Mönchengladbach", away: "FC Bayern", venue: "Borussia-Park", tv: [], note: "Uhrzeit und Sender noch offen" },
         { start: "2027-01-13T20:30:00+01:00", tbc: true, comp: "Bundesliga · 16. Spieltag", home: "FC Bayern", away: "Bayer Leverkusen", venue: "Allianz Arena", tv: [] }
       ],
       results: [
+        { start: "2026-12-13T17:30:00+01:00", comp: "Bundesliga · 13. Spieltag", home: "TSG Hoffenheim", away: "FC Bayern", score: "3:1", outcome: "N", note: "Hoffenheims Hložek trifft doppelt, Ulreich patzt vor dem 3:1 – Bayern verliert nach dem 3:5 gegen Prag schon wieder" },
         { start: "2026-12-08T21:00:00+01:00", comp: "Champions League · 6. Spieltag", home: "FC Bayern", away: "Slavia Prag", score: "3:5", outcome: "N", note: "Tore: Ito, Karl, Olise · Slavia führt zur Pause 3:1 und gewinnt in München – eine bittere Heimniederlage" },
         { start: "2026-12-04T20:30:00+01:00", comp: "Bundesliga · 12. Spieltag", home: "FC Bayern", away: "SC Paderborn 07", score: "1:0", outcome: "S", note: "Tor: Olise (11. Minute) – Torwart Ulreich hält den Sieg fest, Bayern steht wieder ganz oben" },
         { start: "2026-12-01T20:45:00+01:00", comp: "DFB-Pokal · Achtelfinale", home: "FC Bayern", away: "Hertha BSC", score: "6:1", outcome: "S", note: "Olise, Pavlovic (3 Tore), Bischof und ein Eigentor – Bayern steht im Viertelfinale! Upamecano humpelt spät vom Platz" },
-        { start: "2026-11-28T15:30:00+01:00", comp: "Bundesliga", home: "Hamburger SV", away: "FC Bayern", score: "0:0", outcome: "U", note: "Kimmich sieht kurz vor der Pause Rot – Bayern spielt die 2. Halbzeit zu zehnt" },
-        { start: "2026-11-25T21:00:00+01:00", comp: "Champions League", home: "LOSC Lille", away: "FC Bayern", score: "2:1", outcome: "N", note: "Tor: Upamecano · Lille dreht das Spiel durch Ueda und ein unglückliches Eigentor" }
+        { start: "2026-11-28T15:30:00+01:00", comp: "Bundesliga", home: "Hamburger SV", away: "FC Bayern", score: "0:0", outcome: "U", note: "Kimmich sieht kurz vor der Pause Rot – Bayern spielt die 2. Halbzeit zu zehnt" }
       ],
       tables: [
         {
-          title: "Bundesliga 2026/27 · Stand nach dem 12. Spieltag (nur die gesicherten Top-Plätze)",
+          title: "Bundesliga 2026/27 · Stand nach dem 12. Spieltag (vor dem 13. Spieltag, nur gesicherte Top-Plätze)",
           cols: ["Pkt", "Diff"],
           preview: 5,
           rows: [
@@ -47,8 +45,8 @@ window.ARENA_DATA = {
         }
       ],
       news: [
+        { title: "Bayern verliert 1:3 bei der TSG Hoffenheim – Hložek trifft doppelt, Ulreich patzt vor dem 3:1", date: "2026-12-13", source: "fcbayern.com" },
         { title: "Blamage in der Champions League: Bayern verliert zu Hause 3:5 gegen Slavia Prag", date: "2026-12-09", source: "ZDFheute" },
-        { title: "Bayern gewinnt im DFB-Pokal 6:1 gegen Hertha BSC – Pavlovic schießt drei Tore, Bayern ist im Viertelfinale", date: "2026-12-02", source: "Sportschau" },
         { title: "Bayern gewinnt 1:0 gegen Paderborn: Olise trifft früh, Ulreich hält den Sieg fest – Bayern ist wieder Tabellenführer", date: "2026-12-05", source: "Sky Sport" }
       ]
     },
@@ -119,8 +117,8 @@ window.ARENA_DATA = {
       ],
       fixtures: [
         { start: "2027-02-18T20:00:00+01:00", tbc: true, comp: "Saisoneröffnung 2027", title: "Show in Mailand", venue: "Mailand", tv: [], note: "Alle Teams starten gemeinsam in die neue Saison · geplant 18.–20.2. · Uhrzeit noch offen" },
-        { start: "2027-02-24T09:00:00+01:00", tbc: true, comp: "Testfahrten (4 Tage bis 27.2.)", title: "Vorsaison-Test Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Uhrzeit und TV noch offen" },
-        { start: "2027-03-14T16:00:00+01:00", tbc: true, comp: "Rennen · Saisonstart 2027", title: "Großer Preis von Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Uhrzeit und TV noch offen · Wegen der Lage im Nahen Osten wird bis Jahresende endgültig entschieden, ob hier gestartet wird" }
+        { start: "2027-02-24T09:00:00+01:00", tbc: true, comp: "Testfahrten (24.–27.2.)", title: "Vorsaison-Test Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Der einzige Test vor der Saison, 4 Tage · Uhrzeit und TV noch offen" },
+        { start: "2027-03-14T16:00:00+01:00", tbc: true, comp: "Rennen · Saisonstart 2027", title: "Großer Preis von Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Wochenende 12.–14.3. mit Sprint · Uhrzeit und TV noch offen · Wegen der Lage im Nahen Osten wird bis Jahresende endgültig entschieden, ob hier gestartet wird" }
       ],
       results: [
         { start: "2026-12-06T14:00:00+01:00", comp: "GP Abu Dhabi · Saisonfinale", title: "1. Verstappen · 2. Piastri · 3. Antonelli · 5. Russell", outcome: "R", note: "Verstappen überholt Piastri in der vorletzten Runde und gewinnt in Abu Dhabi zum 6. Mal – sein 5. Sieg 2026" },

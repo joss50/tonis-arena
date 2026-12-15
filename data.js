@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-14T06:33:43+01:00",
+  updated: "2026-12-15T06:33:38+01:00",
   owner: "Toni",
   sections: [
     {
@@ -15,7 +15,7 @@ window.ARENA_DATA = {
       status: [
         { label: "Bundesliga", value: "1:3 in Hoffenheim", detail: "Vor dem 13. Spieltag 26 Pkt (Platz 2, Dortmund 27) – die neue Tabelle ist noch nicht bestätigt" },
         { label: "Champions League", value: "8 Punkte", detail: "6 Spiele · 3:5 gegen Slavia Prag – die direkte Qualifikation fürs Achtelfinale ist fast außer Reichweite" },
-        { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – Auslosung war am 13.12., Gegner hier noch nicht bestätigt" }
+        { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – in der Auslosung am 13.12. zieht Bayern ein Auswärtsspiel beim FC Augsburg (Termin noch offen)" }
       ],
       fixtures: [
         { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", venue: "Allianz Arena", tv: [], note: "Freitag 20:30 · Sender noch offen (Freitag meist Sky)" },

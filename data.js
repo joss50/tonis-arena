@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-15T06:33:38+01:00",
+  updated: "2026-12-16T06:33:30+01:00",
   owner: "Toni",
   sections: [
     {
@@ -59,7 +59,7 @@ window.ARENA_DATA = {
       tagline: "La Mitad Más Uno",
       colors: { primary: "#F2C230", secondary: "#0B3D91", glow: "rgba(242,194,48,.30)" },
       status: [
-        { label: "Torneo Clausura", value: "Aus im Halbfinale", detail: "0:2 bei Rosario Central – das Finale spielt Rosario gegen River am 12.12. in La Plata" },
+        { label: "Torneo Clausura", value: "Aus im Halbfinale", detail: "0:2 bei Rosario Central – River gewann das Finale am 12.12. gegen Rosario Central 4:2 im Elfmeterschießen (0:0)" },
         { label: "Copa Sudamericana", value: "Sieger! 🏆", detail: "2:0 im Finale gegen Atlético Mineiro" },
         { label: "Copa Argentina", value: "Sieger! 🏆", detail: "3:0 im Finale gegen Platense · schon der 3. Titel in etwa 25 Tagen" }
       ],
@@ -99,7 +99,7 @@ window.ARENA_DATA = {
       news: [
         { title: "Boca schlägt Gimnasia 1:0 nach Verlängerung – Enner Valencia trifft per Kopf, im Halbfinale wartet Rosario Central", date: "2026-11-29", source: "La Nación" },
         { title: "Boca ist Copa-Argentina-Sieger: 3:0 gegen Platense in Santiago del Estero – Tore von Villa, Velasco und Bareiro", date: "2026-12-03", source: "La Nación" },
-        { title: "Rosario Central gewinnt 2:0 gegen Boca und trifft im Finale auf River (Sa 12.12., La Plata) – River schlug Independiente 6:1", date: "2026-12-07", source: "ESPN / Los Andes" }
+        { title: "River Plate wird Clausura-Meister: 0:0 gegen Rosario Central, 4:2 im Elfmeterschießen – Boca war im Halbfinale an Rosario gescheitert", date: "2026-12-12", source: "Buenos Aires Herald" }
       ]
     },
 

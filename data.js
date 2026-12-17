@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-16T06:33:30+01:00",
+  updated: "2026-12-17T06:33:29+01:00",
   owner: "Toni",
   sections: [
     {
@@ -18,7 +18,7 @@ window.ARENA_DATA = {
         { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – in der Auslosung am 13.12. zieht Bayern ein Auswärtsspiel beim FC Augsburg (Termin noch offen)" }
       ],
       fixtures: [
-        { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", venue: "Allianz Arena", tv: [], note: "Freitag 20:30 · Sender noch offen (Freitag meist Sky)" },
+        { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", venue: "Allianz Arena", tv: ["Sat.1", "Joyn", "Sky"], note: "Freitag 20:30 · Free-TV bei Sat.1 und im kostenlosen Joyn-Stream (ab 20:00)" },
         { start: "2027-01-05T18:15:00+01:00", comp: "Testspiel", home: "FC Bayern", away: "Ajax Amsterdam", venue: "Nairobi (Kenia)", tv: ["ProSieben", "FC Bayern.tv plus"] },
         { start: "2027-01-09T15:30:00+01:00", tbc: true, comp: "Bundesliga · 15. Spieltag", home: "Borussia Mönchengladbach", away: "FC Bayern", venue: "Borussia-Park", tv: [], note: "Uhrzeit und Sender noch offen" },
         { start: "2027-01-13T20:30:00+01:00", tbc: true, comp: "Bundesliga · 16. Spieltag", home: "FC Bayern", away: "Bayer Leverkusen", venue: "Allianz Arena", tv: [] }

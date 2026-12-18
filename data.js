@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-17T06:33:29+01:00",
+  updated: "2026-12-18T06:34:00+01:00",
   owner: "Toni",
   sections: [
     {

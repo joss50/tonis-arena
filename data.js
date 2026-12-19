@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-18T06:34:00+01:00",
+  updated: "2026-12-19T06:34:00+01:00",
   owner: "Toni",
   sections: [
     {
@@ -13,22 +13,22 @@ window.ARENA_DATA = {
       tagline: "Mia san mia",
       colors: { primary: "#DC052D", secondary: "#0066B2", glow: "rgba(220,5,45,.35)" },
       status: [
-        { label: "Bundesliga", value: "1:3 in Hoffenheim", detail: "Vor dem 13. Spieltag 26 Pkt (Platz 2, Dortmund 27) – die neue Tabelle ist noch nicht bestätigt" },
+        { label: "Bundesliga", value: "2:0 gegen Bremen", detail: "Wiedergutmachung zum Jahresabschluss – Bayern ist Zweiter, dicht hinter Dortmund (genaue Punkte noch nicht bestätigt)" },
         { label: "Champions League", value: "8 Punkte", detail: "6 Spiele · 3:5 gegen Slavia Prag – die direkte Qualifikation fürs Achtelfinale ist fast außer Reichweite" },
         { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – in der Auslosung am 13.12. zieht Bayern ein Auswärtsspiel beim FC Augsburg (Termin noch offen)" }
       ],
       fixtures: [
-        { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", venue: "Allianz Arena", tv: ["Sat.1", "Joyn", "Sky"], note: "Freitag 20:30 · Free-TV bei Sat.1 und im kostenlosen Joyn-Stream (ab 20:00)" },
         { start: "2027-01-05T18:15:00+01:00", comp: "Testspiel", home: "FC Bayern", away: "Ajax Amsterdam", venue: "Nairobi (Kenia)", tv: ["ProSieben", "FC Bayern.tv plus"] },
         { start: "2027-01-09T15:30:00+01:00", tbc: true, comp: "Bundesliga · 15. Spieltag", home: "Borussia Mönchengladbach", away: "FC Bayern", venue: "Borussia-Park", tv: [], note: "Uhrzeit und Sender noch offen" },
-        { start: "2027-01-13T20:30:00+01:00", tbc: true, comp: "Bundesliga · 16. Spieltag", home: "FC Bayern", away: "Bayer Leverkusen", venue: "Allianz Arena", tv: [] }
+        { start: "2027-01-13T20:30:00+01:00", tbc: true, comp: "Bundesliga · 16. Spieltag", home: "FC Bayern", away: "Bayer Leverkusen", venue: "Allianz Arena", tv: [] },
+        { start: "2027-01-20T21:00:00+01:00", tbc: true, comp: "Champions League", home: "Manchester United", away: "FC Bayern", venue: "Old Trafford, Manchester", tv: [], note: "Spiel am 20.1. laut Medienbericht · Uhrzeit und Sender noch offen" }
       ],
       results: [
+        { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", score: "2:0", outcome: "S", note: "Tore: Luis Díaz (13.) und Upamecano (66.) – Urbig hält die Null, Heimsieg zum Jahresabschluss vor 75.000 Fans" },
         { start: "2026-12-13T17:30:00+01:00", comp: "Bundesliga · 13. Spieltag", home: "TSG Hoffenheim", away: "FC Bayern", score: "3:1", outcome: "N", note: "Hoffenheims Hložek trifft doppelt, Ulreich patzt vor dem 3:1 – Bayern verliert nach dem 3:5 gegen Prag schon wieder" },
         { start: "2026-12-08T21:00:00+01:00", comp: "Champions League · 6. Spieltag", home: "FC Bayern", away: "Slavia Prag", score: "3:5", outcome: "N", note: "Tore: Ito, Karl, Olise · Slavia führt zur Pause 3:1 und gewinnt in München – eine bittere Heimniederlage" },
         { start: "2026-12-04T20:30:00+01:00", comp: "Bundesliga · 12. Spieltag", home: "FC Bayern", away: "SC Paderborn 07", score: "1:0", outcome: "S", note: "Tor: Olise (11. Minute) – Torwart Ulreich hält den Sieg fest, Bayern steht wieder ganz oben" },
         { start: "2026-12-01T20:45:00+01:00", comp: "DFB-Pokal · Achtelfinale", home: "FC Bayern", away: "Hertha BSC", score: "6:1", outcome: "S", note: "Olise, Pavlovic (3 Tore), Bischof und ein Eigentor – Bayern steht im Viertelfinale! Upamecano humpelt spät vom Platz" },
-        { start: "2026-11-28T15:30:00+01:00", comp: "Bundesliga", home: "Hamburger SV", away: "FC Bayern", score: "0:0", outcome: "U", note: "Kimmich sieht kurz vor der Pause Rot – Bayern spielt die 2. Halbzeit zu zehnt" }
       ],
       tables: [
         {
@@ -45,9 +45,9 @@ window.ARENA_DATA = {
         }
       ],
       news: [
+        { title: "Heimsieg zum Jahresabschluss: Bayern schlägt Werder Bremen 2:0 – Díaz und Upamecano treffen, Urbig hält die Null", date: "2026-12-18", source: "fcbayern.com" },
         { title: "Bayern verliert 1:3 bei der TSG Hoffenheim – Hložek trifft doppelt, Ulreich patzt vor dem 3:1", date: "2026-12-13", source: "fcbayern.com" },
-        { title: "Blamage in der Champions League: Bayern verliert zu Hause 3:5 gegen Slavia Prag", date: "2026-12-09", source: "ZDFheute" },
-        { title: "Bayern gewinnt 1:0 gegen Paderborn: Olise trifft früh, Ulreich hält den Sieg fest – Bayern ist wieder Tabellenführer", date: "2026-12-05", source: "Sky Sport" }
+        { title: "Blamage in der Champions League: Bayern verliert zu Hause 3:5 gegen Slavia Prag", date: "2026-12-09", source: "ZDFheute" }
       ]
     },
 

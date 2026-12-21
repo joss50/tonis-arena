@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-20T06:33:49+01:00",
+  updated: "2026-12-21T06:33:45+01:00",
   owner: "Toni",
   sections: [
     {
@@ -13,7 +13,7 @@ window.ARENA_DATA = {
       tagline: "Mia san mia",
       colors: { primary: "#DC052D", secondary: "#0066B2", glow: "rgba(220,5,45,.35)" },
       status: [
-        { label: "Bundesliga", value: "2:0 gegen Bremen", detail: "Wiedergutmachung zum Jahresabschluss – Bayern ist Zweiter, dicht hinter Dortmund (genaue Punkte noch nicht bestätigt)" },
+        { label: "Bundesliga", value: "2:0 gegen Bremen", detail: "Wiedergutmachung zum Jahresabschluss – laut FC Bayern 29 Punkte aus 14 Spielen zur Winterpause (Tabellenplatz noch nicht bestätigt)" },
         { label: "Champions League", value: "8 Punkte", detail: "6 Spiele · 3:5 gegen Slavia Prag – die direkte Qualifikation fürs Achtelfinale ist fast außer Reichweite" },
         { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – in der Auslosung am 13.12. zieht Bayern ein Auswärtsspiel beim FC Augsburg (Termin noch offen)" }
       ],
@@ -65,8 +65,8 @@ window.ARENA_DATA = {
         { label: "Copa Argentina", value: "Sieger! 🏆", detail: "3:0 im Finale gegen Platense · schon der 3. Titel in etwa 25 Tagen" }
       ],
       fixtures: [
-        { start: "2027-02-17T01:00:00+01:00", tbc: true, comp: "Recopa Sudamericana · Hinspiel", home: "Boca Juniors", away: "Palmeiras", venue: "La Bombonera, Buenos Aires", tv: [], note: "Sudamericana-Sieger gegen Libertadores-Sieger · Termin vorläufig (Mi 17.2.), Uhrzeit und Sender offen" },
-        { start: "2027-02-24T01:00:00+01:00", tbc: true, comp: "Recopa Sudamericana · Rückspiel", home: "Palmeiras", away: "Boca Juniors", venue: "Allianz Parque, São Paulo", tv: [], note: "Termin vorläufig (Mi 24.2.), Uhrzeit und Sender offen" }
+        { start: "2027-02-17T01:00:00+01:00", tbc: true, comp: "Recopa Sudamericana · Hinspiel", home: "Boca Juniors", away: "Palmeiras", venue: "La Bombonera, Buenos Aires", tv: [], note: "Sudamericana-Sieger gegen Libertadores-Sieger · Termin vorläufig (17. oder 18.2., Quellen widersprechen sich), Uhrzeit und Sender offen" },
+        { start: "2027-02-24T01:00:00+01:00", tbc: true, comp: "Recopa Sudamericana · Rückspiel", home: "Palmeiras", away: "Boca Juniors", venue: "Allianz Parque, São Paulo", tv: [], note: "Termin vorläufig (24. oder 25.2., Quellen widersprechen sich), Uhrzeit und Sender offen" }
       ],
       results: [
         { start: "2026-12-07T02:00:00+01:00", comp: "Torneo Clausura · Halbfinale", home: "Rosario Central", away: "Boca Juniors", score: "2:0", outcome: "N", note: "Di María trifft per Elfmeter (10. Minute), Pizarro legt nach – Boca verpasst das Finale, die Copa-Titel bleiben" },

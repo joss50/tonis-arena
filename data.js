@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-21T06:33:45+01:00",
+  updated: "2026-12-22T06:33:33+01:00",
   owner: "Toni",
   sections: [
     {
@@ -20,9 +20,11 @@ window.ARENA_DATA = {
       fixtures: [
         { start: "2027-01-05T18:15:00+01:00", comp: "Testspiel", home: "FC Bayern", away: "Ajax Amsterdam", venue: "Nairobi (Kenia)", tv: ["ProSieben", "FC Bayern.tv plus"] },
         { start: "2027-01-09T18:30:00+01:00", comp: "Bundesliga · 15. Spieltag", home: "Borussia Mönchengladbach", away: "FC Bayern", venue: "Borussia-Park", tv: ["Sky"], note: "Samstagabend-Spiel um 18:30" },
-        { start: "2027-01-13T20:30:00+01:00", tbc: true, comp: "Bundesliga · 16. Spieltag", home: "FC Bayern", away: "Bayer Leverkusen", venue: "Allianz Arena", tv: [] },
+        { start: "2027-01-13T20:30:00+01:00", comp: "Bundesliga · 16. Spieltag", home: "FC Bayern", away: "Bayer Leverkusen", venue: "Allianz Arena", tv: [], note: "Mittwochabend-Spiel · Sender noch offen" },
+        { start: "2027-01-16T18:30:00+01:00", comp: "Bundesliga · 17. Spieltag", home: "Eintracht Frankfurt", away: "FC Bayern", venue: "Deutsche Bank Park, Frankfurt", tv: ["Sky"], note: "Letztes Spiel der Hinrunde · Samstagabend-Spiel um 18:30" },
         { start: "2027-01-20T21:00:00+01:00", tbc: true, comp: "Champions League", home: "Manchester United", away: "FC Bayern", venue: "Old Trafford, Manchester", tv: [], note: "Spiel am 20.1. laut Medienbericht · Uhrzeit und Sender noch offen" },
-        { start: "2027-01-23T15:30:00+01:00", comp: "Bundesliga · 18. Spieltag", home: "VfB Stuttgart", away: "FC Bayern", venue: "MHPArena, Stuttgart", tv: [], note: "Sender noch offen" }
+        { start: "2027-01-23T15:30:00+01:00", comp: "Bundesliga · 18. Spieltag", home: "VfB Stuttgart", away: "FC Bayern", venue: "MHPArena, Stuttgart", tv: [], note: "Sender noch offen" },
+        { start: "2027-01-27T21:00:00+01:00", tbc: true, comp: "Champions League", home: "FC Bayern", away: "Real Betis", venue: "Allianz Arena", tv: [], note: "Termin laut Medienbericht · Sender noch offen" }
       ],
       results: [
         { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", score: "2:0", outcome: "S", note: "Tore: Luis Díaz (13.) und Upamecano (66.) – Urbig hält die Null, Heimsieg zum Jahresabschluss vor 75.000 Fans" },
@@ -65,8 +67,8 @@ window.ARENA_DATA = {
         { label: "Copa Argentina", value: "Sieger! 🏆", detail: "3:0 im Finale gegen Platense · schon der 3. Titel in etwa 25 Tagen" }
       ],
       fixtures: [
-        { start: "2027-02-17T01:00:00+01:00", tbc: true, comp: "Recopa Sudamericana · Hinspiel", home: "Boca Juniors", away: "Palmeiras", venue: "La Bombonera, Buenos Aires", tv: [], note: "Sudamericana-Sieger gegen Libertadores-Sieger · Termin vorläufig (17. oder 18.2., Quellen widersprechen sich), Uhrzeit und Sender offen" },
-        { start: "2027-02-24T01:00:00+01:00", tbc: true, comp: "Recopa Sudamericana · Rückspiel", home: "Palmeiras", away: "Boca Juniors", venue: "Allianz Parque, São Paulo", tv: [], note: "Termin vorläufig (24. oder 25.2., Quellen widersprechen sich), Uhrzeit und Sender offen" }
+        { start: "2027-02-19T01:30:00+01:00", comp: "Recopa Sudamericana · Hinspiel", home: "Boca Juniors", away: "Palmeiras", venue: "La Bombonera, Buenos Aires", tv: [], note: "Sudamericana-Sieger gegen Libertadores-Sieger · Anpfiff 18.2. um 21:30 Uhr argentinischer Zeit = 19.2. um 01:30 deutscher Zeit · Sender in Argentinien und Deutschland noch offen" },
+        { start: "2027-02-26T01:30:00+01:00", comp: "Recopa Sudamericana · Rückspiel", home: "Palmeiras", away: "Boca Juniors", venue: "Stadion von Palmeiras, São Paulo", tv: [], note: "Anpfiff 25.2. um 21:30 Uhr argentinischer Zeit = 26.2. um 01:30 deutscher Zeit · Sender noch offen (in Brasilien zeigt Globo)" }
       ],
       results: [
         { start: "2026-12-07T02:00:00+01:00", comp: "Torneo Clausura · Halbfinale", home: "Rosario Central", away: "Boca Juniors", score: "2:0", outcome: "N", note: "Di María trifft per Elfmeter (10. Minute), Pizarro legt nach – Boca verpasst das Finale, die Copa-Titel bleiben" },

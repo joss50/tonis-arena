@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-22T06:33:33+01:00",
+  updated: "2026-12-23T06:34:00+01:00",
   owner: "Toni",
   sections: [
     {
@@ -22,9 +22,9 @@ window.ARENA_DATA = {
         { start: "2027-01-09T18:30:00+01:00", comp: "Bundesliga · 15. Spieltag", home: "Borussia Mönchengladbach", away: "FC Bayern", venue: "Borussia-Park", tv: ["Sky"], note: "Samstagabend-Spiel um 18:30" },
         { start: "2027-01-13T20:30:00+01:00", comp: "Bundesliga · 16. Spieltag", home: "FC Bayern", away: "Bayer Leverkusen", venue: "Allianz Arena", tv: [], note: "Mittwochabend-Spiel · Sender noch offen" },
         { start: "2027-01-16T18:30:00+01:00", comp: "Bundesliga · 17. Spieltag", home: "Eintracht Frankfurt", away: "FC Bayern", venue: "Deutsche Bank Park, Frankfurt", tv: ["Sky"], note: "Letztes Spiel der Hinrunde · Samstagabend-Spiel um 18:30" },
-        { start: "2027-01-20T21:00:00+01:00", tbc: true, comp: "Champions League", home: "Manchester United", away: "FC Bayern", venue: "Old Trafford, Manchester", tv: [], note: "Spiel am 20.1. laut Medienbericht · Uhrzeit und Sender noch offen" },
+        { start: "2027-01-20T21:00:00+01:00", comp: "Champions League", home: "Manchester United", away: "FC Bayern", venue: "Old Trafford, Manchester", tv: [], note: "Anstoß 21:00 Uhr (Sky und Sportschau nennen dieselbe Zeit) · Sender noch offen" },
         { start: "2027-01-23T15:30:00+01:00", comp: "Bundesliga · 18. Spieltag", home: "VfB Stuttgart", away: "FC Bayern", venue: "MHPArena, Stuttgart", tv: [], note: "Sender noch offen" },
-        { start: "2027-01-27T21:00:00+01:00", tbc: true, comp: "Champions League", home: "FC Bayern", away: "Real Betis", venue: "Allianz Arena", tv: [], note: "Termin laut Medienbericht · Sender noch offen" }
+        { start: "2027-01-27T21:00:00+01:00", comp: "Champions League", home: "FC Bayern", away: "Real Betis", venue: "Allianz Arena", tv: [], note: "Anstoß 21:00 Uhr · Sender noch offen" }
       ],
       results: [
         { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", score: "2:0", outcome: "S", note: "Tore: Luis Díaz (13.) und Upamecano (66.) – Urbig hält die Null, Heimsieg zum Jahresabschluss vor 75.000 Fans" },

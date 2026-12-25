@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-24T06:35:00+01:00",
+  updated: "2026-12-25T06:34:00+01:00",
   owner: "Toni",
   sections: [
     {
@@ -24,7 +24,8 @@ window.ARENA_DATA = {
         { start: "2027-01-16T18:30:00+01:00", comp: "Bundesliga · 17. Spieltag", home: "Eintracht Frankfurt", away: "FC Bayern", venue: "Deutsche Bank Park, Frankfurt", tv: ["Sky"], note: "Letztes Spiel der Hinrunde · Samstagabend-Spiel um 18:30" },
         { start: "2027-01-20T21:00:00+01:00", comp: "Champions League", home: "Manchester United", away: "FC Bayern", venue: "Old Trafford, Manchester", tv: [], note: "Anstoß 21:00 Uhr (Sky und Sportschau nennen dieselbe Zeit) · Sender noch offen" },
         { start: "2027-01-23T15:30:00+01:00", comp: "Bundesliga · 18. Spieltag", home: "VfB Stuttgart", away: "FC Bayern", venue: "MHPArena, Stuttgart", tv: [], note: "Sender noch offen" },
-        { start: "2027-01-27T21:00:00+01:00", comp: "Champions League", home: "FC Bayern", away: "Real Betis", venue: "Allianz Arena", tv: [], note: "Anstoß 21:00 Uhr · Sender noch offen" }
+        { start: "2027-01-27T21:00:00+01:00", comp: "Champions League", home: "FC Bayern", away: "Real Betis", venue: "Allianz Arena", tv: [], note: "Anstoß 21:00 Uhr · Sender noch offen" },
+        { start: "2027-01-30T18:30:00+01:00", comp: "Bundesliga · 19. Spieltag", home: "FC Bayern", away: "FC Schalke 04", venue: "Allianz Arena", tv: ["Sky"], note: "Samstagabend-Spiel um 18:30" }
       ],
       results: [
         { start: "2026-12-18T20:30:00+01:00", comp: "Bundesliga · 14. Spieltag", home: "FC Bayern", away: "Werder Bremen", score: "2:0", outcome: "S", note: "Tore: Luis Díaz (13.) und Upamecano (66.) – Urbig hält die Null, Heimsieg zum Jahresabschluss vor 75.000 Fans" },
@@ -67,6 +68,8 @@ window.ARENA_DATA = {
         { label: "Copa Argentina", value: "Sieger! 🏆", detail: "3:0 im Finale gegen Platense · schon der 3. Titel in etwa 25 Tagen" }
       ],
       fixtures: [
+        { start: "2027-01-24T00:00:00+01:00", tbc: true, comp: "Torneo Apertura · 1. Spieltag", home: "Estudiantes de La Plata", away: "Boca Juniors", venue: "La Plata", tv: [], note: "Start der neuen Liga-Saison 2027 · Datum laut ESPN, Uhrzeit und Sender noch offen" },
+        { start: "2027-01-31T00:00:00+01:00", tbc: true, comp: "Torneo Apertura · 2. Spieltag", home: "Boca Juniors", away: "Talleres", venue: "La Bombonera, Buenos Aires", tv: [], note: "Datum laut ESPN, Uhrzeit und Sender noch offen" },
         { start: "2027-02-19T01:30:00+01:00", comp: "Recopa Sudamericana · Hinspiel", home: "Boca Juniors", away: "Palmeiras", venue: "La Bombonera, Buenos Aires", tv: [], note: "Sudamericana-Sieger gegen Libertadores-Sieger · Anpfiff 18.2. um 21:30 Uhr argentinischer Zeit = 19.2. um 01:30 deutscher Zeit · Sender in Argentinien und Deutschland noch offen" },
         { start: "2027-02-26T01:30:00+01:00", comp: "Recopa Sudamericana · Rückspiel", home: "Palmeiras", away: "Boca Juniors", venue: "Stadion von Palmeiras, São Paulo", tv: [], note: "Anpfiff 25.2. um 21:30 Uhr argentinischer Zeit = 26.2. um 01:30 deutscher Zeit · Sender noch offen (in Brasilien zeigt Globo)" }
       ],
@@ -119,6 +122,7 @@ window.ARENA_DATA = {
         { label: "Finale Abu Dhabi", value: "Verstappen siegt", detail: "Piastri 2., Antonelli 3. · Russell wird Gesamt-Dritter" }
       ],
       fixtures: [
+        { start: "2027-02-08T12:00:00+01:00", tbc: true, comp: "Auto-Präsentation", title: "Williams zeigt das neue Auto", venue: "online", tv: [], note: "Termin laut Williams · Uhrzeit offen, andere Teams folgen noch" },
         { start: "2027-02-18T20:00:00+01:00", tbc: true, comp: "Saisoneröffnung 2027", title: "Show in Mailand", venue: "Mailand", tv: [], note: "Alle Teams starten gemeinsam in die neue Saison · geplant 18.–20.2. · Uhrzeit noch offen" },
         { start: "2027-02-24T09:00:00+01:00", tbc: true, comp: "Testfahrten (24.–27.2.)", title: "Vorsaison-Test Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Der einzige Test vor der Saison, 4 Tage · Uhrzeit und TV noch offen" },
         { start: "2027-03-14T16:00:00+01:00", tbc: true, comp: "Rennen · Saisonstart 2027", title: "Großer Preis von Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Wochenende 12.–14.3. mit Sprint · Uhrzeit und TV noch offen · Wegen der Lage im Nahen Osten wird bis Jahresende endgültig entschieden, ob hier gestartet wird" }

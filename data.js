@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-25T06:34:00+01:00",
+  updated: "2026-12-26T06:33:00+01:00",
   owner: "Toni",
   sections: [
     {
@@ -13,7 +13,7 @@ window.ARENA_DATA = {
       tagline: "Mia san mia",
       colors: { primary: "#DC052D", secondary: "#0066B2", glow: "rgba(220,5,45,.35)" },
       status: [
-        { label: "Bundesliga", value: "2:0 gegen Bremen", detail: "Wiedergutmachung zum Jahresabschluss – laut FC Bayern 29 Punkte aus 14 Spielen zur Winterpause (Tabellenplatz noch nicht bestätigt)" },
+        { label: "Bundesliga", value: "2:0 gegen Bremen", detail: "Wiedergutmachung zum Jahresabschluss – 29 Punkte aus 14 Spielen zur Winterpause – Platz 4, nur 1 Punkt hinter Dortmund (laut Sportschau)" },
         { label: "Champions League", value: "8 Punkte", detail: "6 Spiele · 3:5 gegen Slavia Prag – die direkte Qualifikation fürs Achtelfinale ist fast außer Reichweite" },
         { label: "DFB-Pokal", value: "Viertelfinale", detail: "6:1 gegen Hertha BSC – in der Auslosung am 13.12. zieht Bayern ein Auswärtsspiel beim FC Augsburg (Termin noch offen)" }
       ],
@@ -36,15 +36,12 @@ window.ARENA_DATA = {
       ],
       tables: [
         {
-          title: "Bundesliga 2026/27 · Stand nach dem 12. Spieltag (vor dem 13. Spieltag, nur gesicherte Top-Plätze)",
+          title: "Bundesliga 2026/27 · Stand nach dem 14. Spieltag (Winterpause, nur gesicherte Plätze)",
           cols: ["Pkt", "Diff"],
-          preview: 5,
+          preview: 2,
           rows: [
-            { pos: 1, name: "Borussia Dortmund", v: [27, "+10"] },
-            { pos: 2, name: "FC Bayern", v: [26, "+21"], me: true },
-            { pos: 3, name: "Bayer Leverkusen", v: [25, "+10"] },
-            { pos: 4, name: "SC Freiburg", v: [24, "+11"] },
-            { pos: 5, name: "RB Leipzig", v: [22, "?"] }
+            { pos: 3, name: "Borussia Dortmund", v: [30, "+10"] },
+            { pos: 4, name: "FC Bayern", v: [29, "+21"], me: true }
           ]
         }
       ],

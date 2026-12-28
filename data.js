@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-27T06:34:00+01:00",
+  updated: "2026-12-28T06:34:00+01:00",
   owner: "Toni",
   sections: [
     {
@@ -68,7 +68,8 @@ window.ARENA_DATA = {
         { start: "2027-01-24T00:00:00+01:00", tbc: true, comp: "Torneo Apertura · 1. Spieltag", home: "Estudiantes de La Plata", away: "Boca Juniors", venue: "La Plata", tv: [], note: "Start der neuen Liga-Saison 2027 · Datum laut ESPN, Uhrzeit und Sender noch offen" },
         { start: "2027-01-31T00:00:00+01:00", tbc: true, comp: "Torneo Apertura · 2. Spieltag", home: "Boca Juniors", away: "Talleres", venue: "La Bombonera, Buenos Aires", tv: [], note: "Datum laut ESPN, Uhrzeit und Sender noch offen" },
         { start: "2027-02-19T01:30:00+01:00", tbc: true, comp: "Recopa Sudamericana · Hinspiel", home: "Boca Juniors", away: "Palmeiras", venue: "La Bombonera, Buenos Aires", tv: [], note: "Sudamericana-Sieger gegen Libertadores-Sieger · Anpfiff 18.2. um 21:30 Uhr argentinischer Zeit = 19.2. um 01:30 deutscher Zeit · Termin laut Quellen noch vorläufig (17./18. Feb.) · Sender in Argentinien und Deutschland noch offen" },
-        { start: "2027-02-26T01:30:00+01:00", tbc: true, comp: "Recopa Sudamericana · Rückspiel", home: "Palmeiras", away: "Boca Juniors", venue: "Stadion von Palmeiras, São Paulo", tv: [], note: "Anpfiff 25.2. um 21:30 Uhr argentinischer Zeit = 26.2. um 01:30 deutscher Zeit · Termin noch vorläufig (24./25. Feb.) · Sender noch offen (in Brasilien zeigt Globo)" }
+        { start: "2027-02-26T01:30:00+01:00", tbc: true, comp: "Recopa Sudamericana · Rückspiel", home: "Palmeiras", away: "Boca Juniors", venue: "Stadion von Palmeiras, São Paulo", tv: [], note: "Anpfiff 25.2. um 21:30 Uhr argentinischer Zeit = 26.2. um 01:30 deutscher Zeit · Termin noch vorläufig (24./25. Feb.) · Sender noch offen (in Brasilien zeigt Globo)" },
+        { start: "2027-04-04T00:00:00+02:00", tbc: true, comp: "Torneo Apertura · 10. Spieltag · Superclásico", home: "Boca Juniors", away: "River Plate", venue: "La Bombonera, Buenos Aires", tv: [], note: "Das Derby gegen River am ersten April-Wochenende (Quellen nennen den 4. April) · Uhrzeit und Sender noch offen" }
       ],
       results: [
         { start: "2026-12-07T02:00:00+01:00", comp: "Torneo Clausura · Halbfinale", home: "Rosario Central", away: "Boca Juniors", score: "2:0", outcome: "N", note: "Di María trifft per Elfmeter (10. Minute), Pizarro legt nach – Boca verpasst das Finale, die Copa-Titel bleiben" },
@@ -122,7 +123,8 @@ window.ARENA_DATA = {
         { start: "2027-02-08T12:00:00+01:00", tbc: true, comp: "Auto-Präsentation", title: "Williams zeigt das neue Auto", venue: "online", tv: [], note: "Termin laut Williams · Uhrzeit offen, andere Teams folgen noch" },
         { start: "2027-02-18T20:00:00+01:00", tbc: true, comp: "Saisoneröffnung 2027", title: "Show in Mailand", venue: "Mailand", tv: [], note: "Alle Teams starten gemeinsam in die neue Saison · geplant 18.–20.2. · Uhrzeit noch offen" },
         { start: "2027-02-24T09:00:00+01:00", tbc: true, comp: "Testfahrten (24.–27.2.)", title: "Vorsaison-Test Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Der einzige Test vor der Saison, 4 Tage · Uhrzeit und TV noch offen" },
-        { start: "2027-03-14T16:00:00+01:00", tbc: true, comp: "Rennen · Saisonstart 2027", title: "Großer Preis von Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Wochenende 12.–14.3. mit Sprint · Uhrzeit und TV noch offen · Wegen der Lage im Nahen Osten wird bis Jahresende endgültig entschieden, ob hier gestartet wird" }
+        { start: "2027-03-14T16:00:00+01:00", tbc: true, comp: "Rennen · Saisonstart 2027", title: "Großer Preis von Bahrain", venue: "Sakhir (Bahrain)", tv: [], note: "Wochenende 12.–14.3. mit Sprint · Uhrzeit und TV noch offen · Wegen der Lage im Nahen Osten wird bis Jahresende endgültig entschieden, ob hier gestartet wird" },
+        { start: "2027-04-04T06:00:00+02:00", tbc: true, comp: "Rennen · GP Australien (mit Sprint)", title: "Großer Preis von Australien", venue: "Albert Park, Melbourne", tv: [], note: "Rennwoche ca. 1.–4. April, erstmals mit Sprint · Datum laut Veranstalter vorläufig, Uhrzeit und TV noch offen" }
       ],
       results: [
         { start: "2026-12-06T14:00:00+01:00", comp: "GP Abu Dhabi · Saisonfinale", title: "1. Verstappen · 2. Piastri · 3. Antonelli · 5. Russell", outcome: "R", note: "Verstappen überholt Piastri in der vorletzten Runde und gewinnt in Abu Dhabi zum 6. Mal – sein 5. Sieg 2026" },

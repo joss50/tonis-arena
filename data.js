@@ -2,7 +2,7 @@
     Diese Datei wird automatisch aktualisiert. Alle Zeiten als ISO mit Zeitzone.
     Neue Vereine / Events: einfach ein weiteres Objekt in "sections" ergänzen.  */
 window.ARENA_DATA = {
-  updated: "2026-12-30T06:35:00+01:00",
+  updated: "2026-12-31T06:35:00+01:00",
   owner: "Toni",
   sections: [
     {
@@ -67,9 +67,11 @@ window.ARENA_DATA = {
       fixtures: [
         { start: "2027-01-24T00:00:00+01:00", tbc: true, comp: "Torneo Apertura · 1. Spieltag", home: "Estudiantes de La Plata", away: "Boca Juniors", venue: "La Plata", tv: [], note: "Start der neuen Liga-Saison 2027 · Datum laut ESPN, Uhrzeit und Sender noch offen" },
         { start: "2027-01-31T00:00:00+01:00", tbc: true, comp: "Torneo Apertura · 2. Spieltag", home: "Boca Juniors", away: "Talleres", venue: "La Bombonera, Buenos Aires", tv: [], note: "Datum laut ESPN, Uhrzeit und Sender noch offen" },
+        { start: "2027-02-07T00:00:00+01:00", tbc: true, comp: "Torneo Apertura · 3. Spieltag", home: "Boca Juniors", away: "San Lorenzo", venue: "La Bombonera, Buenos Aires", tv: [], note: "Datum laut ESPN, Uhrzeit und Sender noch offen" },
+        { start: "2027-02-14T00:00:00+01:00", tbc: true, comp: "Torneo Apertura · 4. Spieltag", home: "Barracas Central", away: "Boca Juniors", venue: "Buenos Aires", tv: [], note: "Datum laut ESPN, Uhrzeit und Sender noch offen" },
         { start: "2027-02-19T01:30:00+01:00", tbc: true, comp: "Recopa Sudamericana · Hinspiel", home: "Boca Juniors", away: "Palmeiras", venue: "La Bombonera, Buenos Aires", tv: [], note: "Sudamericana-Sieger gegen Libertadores-Sieger · Anpfiff 18.2. um 21:30 Uhr argentinischer Zeit = 19.2. um 01:30 deutscher Zeit · Termin laut Quellen noch vorläufig (17./18. Feb.) · Sender in Argentinien und Deutschland noch offen" },
         { start: "2027-02-26T01:30:00+01:00", tbc: true, comp: "Recopa Sudamericana · Rückspiel", home: "Palmeiras", away: "Boca Juniors", venue: "Stadion von Palmeiras, São Paulo", tv: [], note: "Anpfiff 25.2. um 21:30 Uhr argentinischer Zeit = 26.2. um 01:30 deutscher Zeit · Termin noch vorläufig (24./25. Feb.) · Sender noch offen (in Brasilien zeigt Globo)" },
-        { start: "2027-04-04T00:00:00+02:00", tbc: true, comp: "Torneo Apertura · 10. Spieltag · Superclásico", home: "Boca Juniors", away: "River Plate", venue: "La Bombonera, Buenos Aires", tv: [], note: "Das Derby gegen River am ersten April-Wochenende (Quellen nennen den 4. April) · Uhrzeit und Sender noch offen" }
+        { start: "2027-04-04T00:00:00+02:00", tbc: true, comp: "Torneo Apertura · 10. Spieltag · Superclásico", home: "Boca Juniors", away: "River Plate", venue: "La Bombonera, Buenos Aires", tv: [], note: "Das Derby gegen River am ersten April-Wochenende (Quellen nennen den 4. oder 11. April – noch unklar) · Uhrzeit und Sender noch offen" }
       ],
       results: [
         { start: "2026-12-07T02:00:00+01:00", comp: "Torneo Clausura · Halbfinale", home: "Rosario Central", away: "Boca Juniors", score: "2:0", outcome: "N", note: "Di María trifft per Elfmeter (10. Minute), Pizarro legt nach – Boca verpasst das Finale, die Copa-Titel bleiben" },
